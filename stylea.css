@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f7f7f7;
+    min-height: 100vh;
+    padding: 40px;
+    overflow-x: hidden;
+    position: relative;
+}
+
+/* BOLINHAS */
+
+body::before{
+    content: "";
+    position: fixed;
+    width: 180px;
+    height: 180px;
+    background: rgba(255, 182, 193, 0.25);
+    border-radius: 50%;
+    top: 120px;
+    left: 50px;
+    z-index: 0;
+}
+
+body::after{
+    content: "";
+    position: fixed;
+    width: 250px;
+    height: 250px;
+    background: rgba(230, 230, 230, 0.4);
+    border-radius: 50%;
+    right: 60px;
+    bottom: 80px;
+    z-index: 0;
+}
+
+/* CONTAINER */
+
+.atividade-container{
+    max-width: 1200px;
+    margin: auto;
+
+    background: white;
+
+    border-radius: 30px;
+
+    padding: 40px;
+
+    display: flex;
+    align-items: center;
+    gap: 50px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    position: relative;
+    z-index: 2;
+}
+
+/* IMAGEM */
+
+.atividade-img{
+    flex: 1;
+}
+
+.atividade-img img{
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+/* TEXTO */
+
+.atividade-texto{
+    flex: 1;
+}
+
+.atividade-texto h2{
+    font-size: 42px;
+    color: #2f3148;
+    margin-bottom: 25px;
+}
+
+.atividade-texto p{
+    font-size: 18px;
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+.atividade-texto strong{
+    color: #ff75a6;
+}
+
+/* BOTÃO */
+
+.btn-back{
+    display: inline-block;
+
+    margin-top: 20px;
+
+    border: 4px solid #9fd8dd;
+    color: #2f3148;
+
+    padding: 16px 35px;
+
+    border-radius: 50px;
+
+    text-decoration: none;
+    font-weight: 600;
+
+    transition: 0.3s;
+}
+
+.btn-back:hover{
+    background: #9fd8dd;
+    transform: scale(1.05);
+}
+
+/* RESPONSIVO */
+
+@media(max-width: 900px){
+
+    .atividade-container{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .atividade-texto h2{
+        font-size: 32px;
+    }
+
+}
+
+@media(max-width: 768px){
+
+    body{
+        padding: 20px;
+    }
+
+    .atividade-container{
+        padding: 25px;
+    }
+
+    .atividade-texto p{
+        font-size: 16px;
+    }
+
+}
